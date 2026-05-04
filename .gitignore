@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Twitter archive files — contain personal data, never commit
+tweets.js
+like.js
+data/
+assets/
+
+# Generated runtime files — contain personal tweet/like content
+flagged_tweets.json
+unflagged_tweets.json
+processed_ids.json
+flagged_likes.json
+unflagged_likes.json
+processed_like_ids.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
